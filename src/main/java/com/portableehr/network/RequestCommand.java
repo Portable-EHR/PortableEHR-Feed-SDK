@@ -8,9 +8,10 @@ public enum RequestCommand {
     PULL_BUNDLE("pullBundle"),
     PUSH_SINGLE("pushSingle"),
     PUSH_BUNDLE("pushBundle"),
-    FUNNEL_SINGLE("funnelSingle");
+    FUNNEL_SINGLE("funnelSingle"),
+    DELETE_SINGLE("deleteSingle");
 
-    private String value;
+    private final String value;
 
     RequestCommand(String value) {
         this.value = value;

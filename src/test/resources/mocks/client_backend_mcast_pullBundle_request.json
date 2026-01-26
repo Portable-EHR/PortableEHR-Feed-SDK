@@ -1,0 +1,10 @@
+{
+  "feedAlias": "fiktivDP",
+  "command": "pullBundle",
+  "parameters": {
+    "phase": "editing",
+    "phaseStatus": "started",
+    "maxItems": 10,
+    "offset": 0
+  }
+}

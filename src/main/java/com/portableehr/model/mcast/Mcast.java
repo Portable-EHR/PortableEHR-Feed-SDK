@@ -94,7 +94,173 @@ public class Mcast {
   @JsonFormat(shape = JsonFormat.Shape.STRING, pattern = "yyyy-MM-dd'T'HH:mm:ss.SSSXXX")
   private Date lastUpdated = null;
 
-
   public Mcast() {
+  }
+
+  public Mcast(String id, String name, String feedAlias, NotificationTemplate template, McastTargetScopeEnum targetScope, McastTarget target, Text senderName, McastPhaseEnum phase,
+               McastPhaseStatusEnum phaseStatus, Boolean mutable, Integer numberOfClients, Integer numberOfNotificationsRouted, Integer numberOfSmsSent, Integer numberOfPnsSent,
+               Integer numberOfEmailSent, Integer numberOfDevices, Date createdOn, Date lastUpdated) {
+    this.id = id;
+    this.name = name;
+    this.feedAlias = feedAlias;
+    this.template = template;
+    this.targetScope = targetScope;
+    this.target = target;
+    this.senderName = senderName;
+    this.phase = phase;
+    this.phaseStatus = phaseStatus;
+    this.mutable = mutable;
+    this.numberOfClients = numberOfClients;
+    this.numberOfNotificationsRouted = numberOfNotificationsRouted;
+    this.numberOfSmsSent = numberOfSmsSent;
+    this.numberOfPnsSent = numberOfPnsSent;
+    this.numberOfEmailSent = numberOfEmailSent;
+    this.numberOfDevices = numberOfDevices;
+    this.createdOn = createdOn;
+    this.lastUpdated = lastUpdated;
+  }
+
+  public String getId() {
+    return id;
+  }
+
+  public void setId(String id) {
+    this.id = id;
+  }
+
+  public String getName() {
+    return name;
+  }
+
+  public void setName(String name) {
+    this.name = name;
+  }
+
+  public String getFeedAlias() {
+    return feedAlias;
+  }
+
+  public void setFeedAlias(String feedAlias) {
+    this.feedAlias = feedAlias;
+  }
+
+  public NotificationTemplate getTemplate() {
+    return template;
+  }
+
+  public void setTemplate(NotificationTemplate template) {
+    this.template = template;
+  }
+
+  public McastTargetScopeEnum getTargetScope() {
+    return targetScope;
+  }
+
+  public void setTargetScope(McastTargetScopeEnum targetScope) {
+    this.targetScope = targetScope;
+  }
+
+  public McastTarget getTarget() {
+    return target;
+  }
+
+  public void setTarget(McastTarget target) {
+    this.target = target;
+  }
+
+  public Text getSenderName() {
+    return senderName;
+  }
+
+  public void setSenderName(Text senderName) {
+    this.senderName = senderName;
+  }
+
+  public McastPhaseEnum getPhase() {
+    return phase;
+  }
+
+  public void setPhase(McastPhaseEnum phase) {
+    this.phase = phase;
+  }
+
+  public McastPhaseStatusEnum getPhaseStatus() {
+    return phaseStatus;
+  }
+
+  public void setPhaseStatus(McastPhaseStatusEnum phaseStatus) {
+    this.phaseStatus = phaseStatus;
+  }
+
+  public Boolean getMutable() {
+    return mutable;
+  }
+
+  public void setMutable(Boolean mutable) {
+    this.mutable = mutable;
+  }
+
+  public Integer getNumberOfClients() {
+    return numberOfClients;
+  }
+
+  public void setNumberOfClients(Integer numberOfClients) {
+    this.numberOfClients = numberOfClients;
+  }
+
+  public Integer getNumberOfNotificationsRouted() {
+    return numberOfNotificationsRouted;
+  }
+
+  public void setNumberOfNotificationsRouted(Integer numberOfNotificationsRouted) {
+    this.numberOfNotificationsRouted = numberOfNotificationsRouted;
+  }
+
+  public Integer getNumberOfSmsSent() {
+    return numberOfSmsSent;
+  }
+
+  public void setNumberOfSmsSent(Integer numberOfSmsSent) {
+    this.numberOfSmsSent = numberOfSmsSent;
+  }
+
+  public Integer getNumberOfPnsSent() {
+    return numberOfPnsSent;
+  }
+
+  public void setNumberOfPnsSent(Integer numberOfPnsSent) {
+    this.numberOfPnsSent = numberOfPnsSent;
+  }
+
+  public Integer getNumberOfEmailSent() {
+    return numberOfEmailSent;
+  }
+
+  public void setNumberOfEmailSent(Integer numberOfEmailSent) {
+    this.numberOfEmailSent = numberOfEmailSent;
+  }
+
+  public Integer getNumberOfDevices() {
+    return numberOfDevices;
+  }
+
+  public void setNumberOfDevices(Integer numberOfDevices) {
+    this.numberOfDevices = numberOfDevices;
+  }
+
+  public Date getCreatedOn() {
+    return createdOn;
+  }
+
+  public void setCreatedOn(Date createdOn) {
+    this.createdOn = createdOn;
+  }
+
+  public Date getLastUpdated() {
+    return lastUpdated;
+  }
+
+  public void setLastUpdated(Date lastUpdated) {
+    this.lastUpdated = lastUpdated;
   }
 }
