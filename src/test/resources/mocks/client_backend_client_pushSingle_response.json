@@ -4,6 +4,7 @@
     "message": "Processed patient with file [G60KVCG0]"
   },
   "responseContent": {
+    "feedItemId": "ee4f054b-7d82-4d5f-a12f-eb52edcdb4fb",
     "backendItemId": "ee4f054b-7d82-4d5f-a12f-eb52edcdb4fb",
     "backendItem": {
       "backendClientId": "3eac3c2c-e546-46d9-b282-6821e3268c53",
@@ -46,6 +47,16 @@
         "gender": "M",
         "dateOfBirth": "2016-12-02"
       }
+    },
+    "admission": {
+      "statusCode": "ADMISSION_COMPLETE",
+      "message": {
+        "renderer": "text",
+        "en": "Portable EHR has sucessfully processed your request for patient named [...].",
+        "fr": "DSÉ Portable a traité avec succès votre demande pour le patient nommé [...].",
+        "es": "El sistema Portable EHR ha procesado correctamente su solicitud para el paciente llamado [...]."
+      },
+      "createdOn": "2025-11-07T12:36:26.000Z"
     }
   }
 }

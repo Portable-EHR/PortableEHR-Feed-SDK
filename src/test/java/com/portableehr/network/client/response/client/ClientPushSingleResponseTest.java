@@ -17,8 +17,13 @@ public class ClientPushSingleResponseTest extends SerializationDeserializationTe
     }
 
     @Test
-    public void testClientPushSingleErrorResponse() throws Exception {
-        test("mocks/client_backend_client_pushSingle_response_error.json", ClientPushSingleResponse.class);
+    public void testClientPushSingleFHErrorsResponse() throws Exception {
+        test("mocks/client_backend_client_pushSingle_response_fh_error.json", ClientPushSingleResponse.class);
+    }
+
+    @Test
+    public void testClientPushSingleBackendErrorResponse() throws Exception {
+        test("mocks/client_backend_client_pushSingle_response_backend_error.json", ClientPushSingleResponse.class);
     }
 
 }

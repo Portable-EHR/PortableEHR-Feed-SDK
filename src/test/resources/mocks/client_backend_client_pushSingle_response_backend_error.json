@@ -1,0 +1,19 @@
+{
+  "requestStatus": {
+    "status": "INVALID_PARAMETERS",
+    "message": "FeedItemValidation: Invalid FeedClient :\n.demographics.dateOfBirth (\"2025-04-03T00:00:00.000Z\"): invalid date in the future.\n.demographics.name.familyName (\"3\"): invalid mandatory name string.\n.demographics.name.firstName (\"3\"): invalid mandatory name string.\n.demographics.name.middleName (\"3.3.3.\"): invalid optional name string.\n.demographics.nameAtBirth.familyName (\"3\"): invalid mandatory name string.\n.demographics.nameAtBirth.firstName (\"3\"): invalid mandatory name string.\n.demographics.nameAtBirth.middleName (\"3.3.3.\"): invalid optional name string.\n.locatedWith.contact.lastName (\"3\"): invalid mandatory name string.\n.locatedWith.contact.firstName (\"3\"): invalid mandatory name string."
+  },
+  "responseContent": {
+    "feedItemId": "ee4f054b-7d82-4d5f-a12f-eb52edcdb4fb",
+    "admission": {
+      "statusCode": "CONFLICT_NAME",
+      "message": {
+        "renderer": "text",
+        "en": "The name received ... is different from the name of a patient with the same identifiers  on file at  [La clinique privée Créa-Med]",
+        "fr": "Le nom reçu ... diffère du nom d'un autre patient avec les mêmes pièces d'identité enregistré à [La clinique privée Créa-Med]",
+        "es": "El nombre recibido ... es diferente del nombre de un paciente con los mismos identificadores registrado en [La clinique privée Créa-Med]"
+      },
+      "createdOn": "2025-11-07T12:36:26.000Z"
+    }
+  }
+}

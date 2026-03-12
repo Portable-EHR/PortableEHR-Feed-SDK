@@ -10,12 +10,12 @@
     "mobileVerified": false,
     "lastSeen": "2025-11-07T12:36:26.000Z",
     "admission": {
-      "statusCode": "ERROR_INVALID_EMAIL",
+      "statusCode": "ADMISSION_COMPLETE",
       "message": {
         "renderer": "text",
-        "en": "The received email [kennedy.peckray.5739@mailinator.com] for patient named [Kennedy SIM.UHagk5Fh.Trisha Peck-Ray] is not a valid email address.",
-        "fr": "L'addresse courriel reçue [kennedy.peckray.5739@mailinator.com] pour le patient [Kennedy SIM.UHagk5Fh.Trisha Peck-Ray] est invalide.",
-        "es": "El correo electrónico recibido [kennedy.peckray.5739@mailinator.com] para el paciente llamado [Kennedy SIM.UHagk5Fh.Trisha Peck-Ray] no es una dirección de correo electrónico válida."
+        "en": "Portable EHR has sucessfully processed your request for patient named [...].",
+        "fr": "DSÉ Portable a traité avec succès votre demande pour le patient nommé [...].",
+        "es": "El sistema Portable EHR ha procesado correctamente su solicitud para el paciente llamado [...]."
       },
       "createdOn": "2025-11-07T12:36:26.000Z"
     },
