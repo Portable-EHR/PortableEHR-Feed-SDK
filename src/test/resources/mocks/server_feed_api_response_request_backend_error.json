@@ -1,0 +1,23 @@
+{
+  "feedAlias": "fiktivDP",
+  "command": "pushSingle",
+  "parameters": {
+    "feedItemId": "00000000-0000-0000-0000-000000000000",
+    "status": "BACKEND",
+    "message": "Backend Api[2.1.015]: [CONFLICT] : Request with feedPatientId [b9bdd7dd-5d81-41c7-8be2-702a1a49f11e] mismatches name.firstName.middleName of prior patient",
+    "responseContent": {
+      "feedItemId": "b9bdd7dd-5d81-41c7-8be2-702a1a49f11e",
+      "admission": {
+        "statusCode": "CONFLICT_NAME",
+        "message": {
+          "renderer": "text",
+          "en": "The name received Guardian 9ba00e23 1 is different from the name of a patient with the same identifiers  on file at  [La clinique privée Créa-Med]",
+          "fr": "Le nom reçu Guardian 9ba00e23 1 diffère du nom d'un autre patient avec les mêmes pièces d'identité enregistré à [La clinique privée Créa-Med]",
+          "es": "El nombre recibido Guardian 9ba00e23 1 es diferente del nombre de un paciente con los mismos identificadores registrado en [La clinique privée Créa-Med]"
+        },
+        "createdOn": "2025-11-07T12:36:26.000Z"
+      }
+    }
+  },
+  "trackingId" : "4b9a0a60-e7b4-11ee-a290-4f164a24ac35"
+}

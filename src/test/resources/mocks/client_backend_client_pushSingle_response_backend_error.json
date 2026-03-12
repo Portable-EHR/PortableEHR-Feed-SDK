@@ -1,7 +1,7 @@
 {
   "requestStatus": {
-    "status": "INVALID_PARAMETERS",
-    "message": "FeedItemValidation: Invalid FeedClient :\n.demographics.dateOfBirth (\"2025-04-03T00:00:00.000Z\"): invalid date in the future.\n.demographics.name.familyName (\"3\"): invalid mandatory name string.\n.demographics.name.firstName (\"3\"): invalid mandatory name string.\n.demographics.name.middleName (\"3.3.3.\"): invalid optional name string.\n.demographics.nameAtBirth.familyName (\"3\"): invalid mandatory name string.\n.demographics.nameAtBirth.firstName (\"3\"): invalid mandatory name string.\n.demographics.nameAtBirth.middleName (\"3.3.3.\"): invalid optional name string.\n.locatedWith.contact.lastName (\"3\"): invalid mandatory name string.\n.locatedWith.contact.firstName (\"3\"): invalid mandatory name string."
+    "status": "BACKEND",
+    "message": "Backend Api[2.1.015]: [CONFLICT] : Request with feedPatientId [b9bdd7dd-5d81-41c7-8be2-702a1a49f11e] mismatches name.firstName.middleName of prior patient"
   },
   "responseContent": {
     "feedItemId": "ee4f054b-7d82-4d5f-a12f-eb52edcdb4fb",
