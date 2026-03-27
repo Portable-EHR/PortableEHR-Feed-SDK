@@ -6,40 +6,37 @@
 package com.portableehr.network.client.response.mcast;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
-import com.portableehr.model.mcast.Mcast;
 import com.portableehr.network.ApiStatus;
 import com.portableehr.network.client.response.FeedHubApiResponse;
-
-import java.util.List;
 
 /**
  * The response to the /backend/mcast [pullBundle] call
  * <pre><code>
  * {
  *   "requestStatus": {@link ApiStatus},
- *   "responseContent": [{@link Mcast}]
+ *   "responseContent": {@link McastPullBundleResponseContent}
  * }
  * </code></pre>
  */
 public class McastPullBundleResponse extends FeedHubApiResponse {
 
     @JsonProperty("responseContent")
-    private List<Mcast> responseContent = null;
+    private McastPullBundleResponseContent responseContent = null;
 
     public McastPullBundleResponse() {
     }
 
-    public McastPullBundleResponse(ApiStatus requestStatus, List<Mcast> responseContent) {
+    public McastPullBundleResponse(ApiStatus requestStatus, McastPullBundleResponseContent responseContent) {
         super(requestStatus, responseContent);
         this.responseContent = responseContent;
     }
 
     @Override
-    public List<Mcast> getResponseContent() {
+    public McastPullBundleResponseContent getResponseContent() {
         return responseContent;
     }
 
-    public void setResponseContent(List<Mcast> responseContent) {
+    public void setResponseContent(McastPullBundleResponseContent responseContent) {
         this.responseContent = responseContent;
     }
 }

@@ -6,54 +6,27 @@
     "template": {
       "description": {
         "renderer": "text",
-        "languages": [
-          {
-            "language": "en",
-            "value": "This is the content of the Mcast"
-          },
-          {
-            "language": "fr",
-            "value": "Voici le contenu du Mcast"
-          },
-          {
-            "language": "es",
-            "value": "Este es el contenido del Mcast"
-          }
-        ]
+        "languages": {
+          "en": "EN:: You can't synthesize the protocol without hacking the back-end IB protocol!",
+          "fr": "FR:: I'll input the back-end ADP capacitor, that should bus the XML driver!",
+          "es": "ES:: Try to input the COM monitor, maybe it will generate the multi-byte hard drive!"
+        }
       },
       "summary": {
         "renderer": "text",
-        "languages": [
-          {
-            "language": "en",
-            "value": "This is the text shown in the notification LIST"
-          },
-          {
-            "language": "fr",
-            "value": "Voici le texte affiché dans la liste de notifications"
-          },
-          {
-            "language": "es",
-            "value": "Este es el texto que se muestra en la LISTA de notificaciones"
-          }
-        ]
+        "languages": {
+          "en": "EN:: You can't synthesize the protocol without hacking the back-end IB protocol!",
+          "fr": "FR:: I'll input the back-end ADP capacitor, that should bus the XML driver!",
+          "es": "ES:: Try to input the COM monitor, maybe it will generate the multi-byte hard drive!"
+        }
       },
       "subject": {
         "renderer": "text",
-        "languages": [
-          {
-            "language": "en",
-            "value": "This is the subject in the detail of the Mcast"
-          },
-          {
-            "language": "fr",
-            "value": "C'est le sujet abordé en détail dans le Mcast."
-          },
-          {
-            "language": "es",
-            "value": "Este es el tema en detalle del Mcast"
-          }
-        ]
+        "languages": {
+          "en": "EN:: You can't synthesize the protocol without hacking the back-end IB protocol!",
+          "fr": "FR:: I'll input the back-end ADP capacitor, that should bus the XML driver!",
+          "es": "ES:: Try to input the COM monitor, maybe it will generate the multi-byte hard drive!"
+        }
       }
     },
     "target": {

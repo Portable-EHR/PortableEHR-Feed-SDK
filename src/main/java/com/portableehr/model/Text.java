@@ -8,6 +8,7 @@ package com.portableehr.model;
 import com.fasterxml.jackson.annotation.JsonProperty;
 
 import java.util.List;
+import java.util.Map;
 
 /**
  * Text
@@ -24,7 +25,7 @@ public class Text {
   private i18TextRendererEnum renderer = null;
 
   @JsonProperty("languages")
-  private List<TextLanguage> languages = null;
+  private Map<LanguageEnum, String> languages = null;
 
   @JsonProperty("alias")
   private String alias = null;
@@ -32,7 +33,7 @@ public class Text {
   public Text() {
   }
 
-  public Text(i18TextRendererEnum renderer, List<TextLanguage> languages, String alias) {
+  public Text(i18TextRendererEnum renderer, Map<LanguageEnum, String> languages, String alias) {
     this.renderer = renderer;
     this.languages = languages;
     this.alias = alias;
@@ -46,11 +47,11 @@ public class Text {
     this.renderer = renderer;
   }
 
-  public List<TextLanguage> getLanguages() {
+  public Map<LanguageEnum, String> getLanguages() {
     return languages;
   }
 
-  public void setLanguages(List<TextLanguage> languages) {
+  public void setLanguages(Map<LanguageEnum, String> languages) {
     this.languages = languages;
   }
 

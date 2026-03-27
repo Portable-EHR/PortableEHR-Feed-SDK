@@ -3,24 +3,37 @@
     "status": "OK",
     "message": "Returning [2] Multicasts"
   },
-  "responseContent": [
-    {
-      "id": "00000000-0000-0000-0000-000000000000",
-      "name": "New service Multicast",
-      "targetScope": "feed",
-      "phase": "editing",
-      "phaseStatus": "started",
-      "createdOn": "2024-01-14T23:41:21.050Z",
-      "lastUpdated": "2024-01-14T23:41:21.050Z"
-    },
-    {
-      "id": "00000000-0000-0000-0000-000000000001",
-      "name": "Old something Multicast",
-      "targetScope": "feed",
-      "phase": "running",
-      "phaseStatus": "success",
-      "createdOn":   "2023-01-14T23:41:21.050Z",
-      "lastUpdated": "2016-03-16T15:30:45.000Z"
-    }
-  ]
+  "responseContent": {
+    "offset": 0,
+    "hasMore": false,
+    "results": [
+      {
+        "id": "00000000-0000-0000-0000-000000000000",
+        "name": "New service Multicast",
+        "targetScope": "feed",
+        "phase": "editing",
+        "phaseStatus": "started",
+        "createdOn": "2024-01-14T23:41:21.050Z",
+        "lastUpdated": "2024-01-14T23:41:21.050Z"
+      },
+      {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "name": "Old something Multicast",
+        "targetScope": "feed",
+        "phase": "running",
+        "phaseStatus": "success",
+        "createdOn": "2023-01-14T23:41:21.050Z",
+        "lastUpdated": "2016-03-16T15:30:45.000Z"
+      },
+      {
+        "id": "86a0eb49-fa6e-49f8-9cd2-8720701a05c6",
+        "name": "leading-edge",
+        "targetScope": "dispensary",
+        "phase": "running",
+        "phaseStatus": "success",
+        "lastUpdated": "2025-12-30T20:14:01.000Z",
+        "createdOn": "2025-12-30T19:31:29.000Z"
+      }
+    ]
+  }
 }
