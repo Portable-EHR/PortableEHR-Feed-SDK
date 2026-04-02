@@ -20,7 +20,21 @@ import com.portableehr.network.client.response.FeedHubApiResponse;
  */
 public class McastPushSingleResponse extends FeedHubApiResponse {
 
+    private Mcast responseContent;
+
     public McastPushSingleResponse() {
     }
 
+    public McastPushSingleResponse(ApiStatus requestStatus, Mcast responseContent) {
+        super(requestStatus, responseContent);
+    }
+
+    @Override
+    public Mcast getResponseContent() {
+        return responseContent;
+    }
+
+    public void setResponseContent(Mcast responseContent) {
+        this.responseContent = responseContent;
+    }
 }

@@ -1,0 +1,45 @@
+{
+  "requestStatus": {
+    "status": "OK",
+    "message": "Mcast created!"
+  },
+  "responseContent": {
+    "id": "00000000-0000-0000-0000-000000000000",
+    "name": "This is an existing Mcast!",
+    "template": {
+      "description": {
+        "renderer": "text",
+        "languages": {
+          "en": "EN:: You can't synthesize the protocol without hacking the back-end IB protocol!",
+          "fr": "FR:: I'll input the back-end ADP capacitor, that should bus the XML driver!",
+          "es": "ES:: Try to input the COM monitor, maybe it will generate the multi-byte hard drive!"
+        }
+      },
+      "summary": {
+        "renderer": "text",
+        "languages": {
+          "en": "EN:: You can't synthesize the protocol without hacking the back-end IB protocol!",
+          "fr": "FR:: I'll input the back-end ADP capacitor, that should bus the XML driver!",
+          "es": "ES:: Try to input the COM monitor, maybe it will generate the multi-byte hard drive!"
+        }
+      },
+      "subject": {
+        "renderer": "text",
+        "languages": {
+          "en": "EN:: You can't synthesize the protocol without hacking the back-end IB protocol!",
+          "fr": "FR:: I'll input the back-end ADP capacitor, that should bus the XML driver!",
+          "es": "ES:: Try to input the COM monitor, maybe it will generate the multi-byte hard drive!"
+        }
+      }
+    },
+    "target": {
+      "scope": "feed"
+    },
+    "phase": "editing",
+    "phaseStatus": "started",
+    "mutable": false,
+    "numberOfClients": 123,
+    "createdOn": "2024-01-14T23:41:21.050Z",
+    "lastUpdated": "2024-01-14T23:41:21.050Z"
+  }
+}
