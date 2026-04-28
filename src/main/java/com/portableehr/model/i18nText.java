@@ -32,6 +32,9 @@ public class i18nText {
     @JsonProperty("es")
     private String es  = null;
 
+    @JsonProperty("de")
+    private String de  = null;
+
     public i18nText() {
     }
 
@@ -65,5 +68,13 @@ public class i18nText {
 
     public void setEs(String es) {
         this.es = es;
+    }
+
+    public String getDe() {
+        return de;
+    }
+
+    public void setDe(String de) {
+        this.de = de;
     }
 }
