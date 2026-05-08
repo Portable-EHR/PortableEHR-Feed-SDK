@@ -15,7 +15,7 @@ import java.util.Map;
  * <pre><code>
  * {
  *   "renderer": {@link i18TextRendererEnum},
- *   "languages": [{@link TextLanguage}, ...],
+ *   "languages": [[{@link LanguageEnum}] => [string], ...],
  *   "alias": "AN_ALIAS_FOR_THE_TEXT"
  * }
  * </code></pre>
