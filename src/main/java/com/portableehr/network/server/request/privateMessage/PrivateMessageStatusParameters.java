@@ -7,8 +7,7 @@ package com.portableehr.network.server.request.privateMessage;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
 import com.fasterxml.jackson.annotation.JsonProperty;
-import com.portableehr.model.server.PrivateMessageStatusEnum;
-import com.portableehr.network.server.request.FeedHubRequestParameters;
+import com.portableehr.model.PrivateMessageStatusEnum;
 
 import java.util.Date;
 
@@ -22,7 +21,7 @@ import java.util.Date;
  * }
  * </code></pre>
  */
-public class PrivateMessageStatusParameters extends FeedHubRequestParameters {
+public class PrivateMessageStatusParameters {
 
     @JsonProperty("messageId")
     private String messageId = null;

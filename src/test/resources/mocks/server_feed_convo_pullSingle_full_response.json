@@ -1,0 +1,722 @@
+{
+  "requestStatus": {
+    "status": "OK",
+    "message": "Returning conversation 00000000-0000-0000-0000-000000000000"
+  },
+  "responseContent": {
+    "id": "00000000-0000-0000-0000-000000000000",
+    "status": "open",
+    "location": {
+      "en": "Reception",
+      "fr": "Acueil"
+    },
+    "staffTittle": "Client X - Case XYZ",
+    "clientTittle": "Requested documents for my claim",
+    "createdOn": "2021-03-03T14:51:43.622Z",
+    "updatedOn": "2021-03-03T14:51:43.622Z",
+    "participants": [
+      {
+        "id": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+        "participantId": "10000000-0000-0000-0000-000000000001",
+        "type": "client",
+        "role": "participant",
+        "addedOn": "2021-03-03T14:51:43.622Z"
+      },
+      {
+        "id": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+        "participantId": "20000000-0000-0000-0000-000000000002",
+        "type": "staff",
+        "role": "admin",
+        "addedOn": "2021-03-03T14:51:43.622Z"
+      }
+    ],
+    "entries": [
+      {
+        "id": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+        "from": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+        "representedBy": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+        "type": "announcement",
+        "audience": "all",
+        "attachmentCount" : 0,
+        "createdOn": "2021-03-03T14:59:43.622Z",
+        "status" : [
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          },
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          }
+        ],
+        "payload": {
+          "text": "Welcome to the Big Fiktiv Clinic.\nPlease complete the Health History Form and we will get back to you from monday to friday in 24 hours.",
+          "attachments": [
+            {
+              "id": "00000000-0000-0000-0000-000000000000",
+              "name":  "patient-health-history.pdf",
+              "mimeType": "application/pdf"
+            }
+          ],
+          "questionnaires" : [
+            {
+              "surveyId" : 123456789,
+              "title" : "Health History Form",
+              "participants" : [
+                {
+                  "participantUUID" : "00000000-0000-0000-0000-000000000000",
+                  "token" : "A1S2D3F4",
+                  "status" : "complete"
+                }
+              ]
+            }
+          ]
+        },
+        "possibleRepliesTypes": ["questionnaire"]
+      },
+      {
+        "id": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+        "from": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+        "representedBy": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+        "type": "message",
+        "audience": "all",
+        "attachmentCount" : 1,
+        "createdOn": "2021-03-03T14:51:43.622Z",
+        "status" : [
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          },
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          }
+        ],
+        "payload": {
+          "text": "Hello, here is the requested document",
+          "attachments": [
+            {
+              "id": "00000000-0000-0000-0000-000000000000",
+              "name":  "the-document.pdf",
+              "mimeType": "application/pdf"
+            }
+          ],
+          "questionnaires" : [
+            {
+              "surveyId" : 123456789,
+              "title" : "Client satisfaction form",
+              "participants" : [
+                {
+                  "participantUUID" : "00000000-0000-0000-0000-000000000000",
+                  "token" : "A1S2D3F4",
+                  "status" : "incomplete"
+                }
+              ]
+            }
+          ]
+        },
+        "possibleRepliesTypes": ["questionnaire"]
+      },
+      {
+        "id": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+        "from": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+        "type": "message",
+        "audience": "all",
+        "attachmentCount" : 0,
+        "createdOn": "2021-03-03T14:59:43.622Z",
+        "status" : [
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          },
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          }
+        ],
+        "payload": {
+          "text": "Thank you"
+        }
+      },
+      {
+        "id": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+        "from": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+        "type": "status-change",
+        "audience": "client",
+        "attachmentCount" : 0,
+        "createdOn": "2021-03-03T14:59:43.622Z",
+        "status" : [
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          },
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          }
+        ],
+        "payload": {
+          "fromStatus": "open",
+          "toStatus": "closed"
+        }
+      },
+      {
+        "id": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+        "from": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+        "type": "move",
+        "audience": "all",
+        "attachmentCount" : 0,
+        "createdOn": "2021-03-03T14:59:43.622Z",
+        "status" : [
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          },
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          }
+        ],
+        "payload": {
+          "fromLocation": "Dr. X's Waiting room",
+          "toLocation": "Dr. X's office"
+        }
+      },
+      {
+        "id": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+        "from": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+        "type": "participant",
+        "audience": "all",
+        "attachmentCount" : 0,
+        "createdOn": "2021-03-03T14:59:43.622Z",
+        "status" : [
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          },
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          }
+        ],
+        "payload": {
+          "targetParticipantGuid": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+          "action": "add"
+        }
+      },
+      {
+        "id": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+        "from": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+        "type": "participant",
+        "audience": "all",
+        "attachmentCount" : 0,
+        "createdOn": "2021-03-03T14:59:43.622Z",
+        "status" : [
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          },
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          }
+        ],
+        "payload": {
+          "targetParticipantGuid": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+          "action": "remove"
+        }
+      },
+      {
+        "id": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+        "from": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+        "type": "assign",
+        "audience": "all",
+        "attachmentCount" : 0,
+        "createdOn": "2021-03-03T14:59:43.622Z",
+        "status" : [
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          },
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          }
+        ],
+        "payload": {
+          "targetParticipantGuid": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+          "action": "assign",
+          "role": "admin"
+        }
+      },
+      {
+        "id": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+        "from": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+        "type": "share",
+        "audience": "all",
+        "attachmentCount" : 0,
+        "createdOn": "2021-03-03T14:59:43.622Z",
+        "status" : [
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          },
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          }
+        ],
+        "payload": {
+          "id": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+          "type": "private-message",
+          "text": "Here is the message of the specialist"
+        }
+      },
+      {
+        "from": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+        "type": "message",
+        "audience": "all",
+        "attachmentCount" : 0,
+        "id": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+        "createdOn": "2021-03-03T14:59:43.622Z",
+        "status" : [
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          },
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          }
+        ],
+        "mentionedParticipants" : [
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "reminder": "2021-03-03T14:51:43.622Z",
+            "reminderMethod": "sms",
+            "reminderState": "enabled"
+          }
+        ],
+        "payload": {
+          "text": "Did you did the thing?"
+        },
+        "requiresAcknowledge": true,
+        "possibleRepliesTypes": ["free_text", "date", "date_time", "choice"],
+        "choiceReplyOptions": [
+          {
+            "id": "00000000-0000-0000-0000-000000000001",
+            "disablesReminder": true,
+            "label": "Yes"
+          },
+          {
+            "id": "00000000-0000-0000-0000-000000000002",
+            "disablesReminder": false,
+            "label": "Not yet"
+          }
+        ]
+      },
+      {
+        "from": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+        "type": "message",
+        "audience": "all",
+        "attachmentCount" : 0,
+        "id": "00000000-0000-0000-0000-000000000003",
+        "createdOn": "2021-03-03T14:59:43.622Z",
+        "status" : [
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          },
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          }
+        ],
+        "payload": {
+          "choiceReply": {
+            "id": "00000000-0000-0000-0000-000000000001",
+            "disablesReminder": true,
+            "label": "Yes"
+          }
+        },
+        "repliesTo" : {
+          "from": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+          "type": "message",
+          "audience": "all",
+          "attachmentCount" : 0,
+          "id": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+          "createdOn": "2021-03-03T14:59:43.622Z",
+          "status" : [
+            {
+              "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "status": "received",
+              "date": "2021-03-03T14:51:43.622Z"
+            },
+            {
+              "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "status": "received",
+              "date": "2021-03-03T14:51:43.622Z"
+            }
+          ],
+          "mentionedParticipants" : [
+            {
+              "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "reminder": "2021-03-03T14:51:43.622Z",
+              "reminderMethod": "sms",
+              "reminderState": "enabled"
+            }
+          ],
+          "payload": {
+            "text": "Did you did the thing?"
+          },
+          "possibleRepliesTypes": ["free_text", "choice"],
+          "choiceReplyOptions": [
+            {
+              "id": "00000000-0000-0000-0000-000000000001",
+              "disablesReminder": true,
+              "label": "Yes"
+            },
+            {
+              "id": "00000000-0000-0000-0000-000000000002",
+              "disablesReminder": false,
+              "label": "Not yet"
+            }
+          ]
+        }
+      },
+      {
+        "from": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+        "type": "message",
+        "audience": "all",
+        "attachmentCount" : 0,
+        "id": "00000000-0000-0000-0000-000000000003",
+        "createdOn": "2021-03-03T14:59:43.622Z",
+        "status" : [
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          },
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          }
+        ],
+        "payload": {
+          "freeTextReply": "I kind of did it but just maybe"
+        },
+        "repliesTo" : {
+          "from": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+          "type": "message",
+          "audience": "all",
+          "attachmentCount" : 0,
+          "id": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+          "createdOn": "2021-03-03T14:59:43.622Z",
+          "status" : [
+            {
+              "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "status": "received",
+              "date": "2021-03-03T14:51:43.622Z"
+            },
+            {
+              "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "status": "received",
+              "date": "2021-03-03T14:51:43.622Z"
+            }
+          ],
+          "mentionedParticipants" : [
+            {
+              "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "reminder": "2021-03-03T14:51:43.622Z",
+              "reminderMethod": "sms",
+              "reminderState": "enabled"
+            }
+          ],
+          "payload": {
+            "text": "Did you did the thing?"
+          },
+          "possibleRepliesTypes": ["free_text", "choice"],
+          "choiceReplyOptions": [
+            {
+              "id": "00000000-0000-0000-0000-000000000001",
+              "disablesReminder": true,
+              "label": "Yes"
+            },
+            {
+              "id": "00000000-0000-0000-0000-000000000002",
+              "disablesReminder": false,
+              "label": "Not yet"
+            }
+          ]
+        }
+      },
+      {
+        "from": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+        "type": "message",
+        "audience": "all",
+        "attachmentCount" : 0,
+        "id": "00000000-0000-0000-0000-000000000003",
+        "createdOn": "2021-03-03T14:59:43.622Z",
+        "status" : [
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          },
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          }
+        ],
+        "payload": {
+          "dateReply": "2021-03-03"
+        },
+        "repliesTo" : {
+          "from": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+          "type": "message",
+          "audience": "all",
+          "attachmentCount" : 0,
+          "id": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+          "createdOn": "2021-03-03T14:59:43.622Z",
+          "status" : [
+            {
+              "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "status": "received",
+              "date": "2021-03-03T14:51:43.622Z"
+            },
+            {
+              "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "status": "received",
+              "date": "2021-03-03T14:51:43.622Z"
+            }
+          ],
+          "mentionedParticipants" : [
+            {
+              "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "reminder": "2021-03-03T14:51:43.622Z",
+              "reminderMethod": "sms",
+              "reminderState": "enabled"
+            }
+          ],
+          "payload": {
+            "text": "Did you did the thing?"
+          },
+          "possibleRepliesTypes": ["free_text", "choice"],
+          "choiceReplyOptions": [
+            {
+              "id": "00000000-0000-0000-0000-000000000001",
+              "disablesReminder": true,
+              "label": "Yes"
+            },
+            {
+              "id": "00000000-0000-0000-0000-000000000002",
+              "disablesReminder": false,
+              "label": "Not yet"
+            }
+          ]
+        }
+      },
+      {
+        "from": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+        "type": "message",
+        "audience": "all",
+        "attachmentCount" : 0,
+        "id": "00000000-0000-0000-0000-000000000003",
+        "createdOn": "2021-03-03T14:59:43.622Z",
+        "status" : [
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          },
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          }
+        ],
+        "payload": {
+          "dateTimeReply": "2021-03-03T14:51:43.622Z"
+        },
+        "repliesTo" : {
+          "from": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+          "type": "message",
+          "audience": "all",
+          "attachmentCount" : 0,
+          "id": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+          "createdOn": "2021-03-03T14:59:43.622Z",
+          "status" : [
+            {
+              "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "status": "received",
+              "date": "2021-03-03T14:51:43.622Z"
+            },
+            {
+              "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "status": "received",
+              "date": "2021-03-03T14:51:43.622Z"
+            }
+          ],
+          "mentionedParticipants" : [
+            {
+              "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "reminder": "2021-03-03T14:51:43.622Z",
+              "reminderMethod": "sms",
+              "reminderState": "enabled"
+            }
+          ],
+          "payload": {
+            "text": "Did you did the thing?"
+          },
+          "possibleRepliesTypes": ["free_text", "choice"],
+          "choiceReplyOptions": [
+            {
+              "id": "00000000-0000-0000-0000-000000000001",
+              "disablesReminder": true,
+              "label": "Yes"
+            },
+            {
+              "id": "00000000-0000-0000-0000-000000000002",
+              "disablesReminder": false,
+              "label": "Not yet"
+            }
+          ]
+        }
+      },
+      {
+        "from": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+        "type": "message",
+        "audience": "all",
+        "attachmentCount" : 0,
+        "id": "00000000-0000-0000-0000-000000000003",
+        "createdOn": "2021-03-03T14:59:43.622Z",
+        "status" : [
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          },
+          {
+            "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+            "status": "received",
+            "date": "2021-03-03T14:51:43.622Z"
+          }
+        ],
+        "payload": {
+          "surveyIdReply": 123456
+        },
+        "repliesTo" : {
+          "from": "1ef9bda0-e67f-11ea-a057-fdaac99f2222",
+          "type": "message",
+          "audience": "all",
+          "attachmentCount" : 0,
+          "id": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+          "createdOn": "2021-03-03T14:59:43.622Z",
+          "status" : [
+            {
+              "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "status": "received",
+              "date": "2021-03-03T14:51:43.622Z"
+            },
+            {
+              "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "status": "received",
+              "date": "2021-03-03T14:51:43.622Z"
+            }
+          ],
+          "mentionedParticipants" : [
+            {
+              "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+              "reminder": "2021-03-03T14:51:43.622Z",
+              "reminderMethod": "sms",
+              "reminderState": "enabled"
+            }
+          ],
+          "payload": {
+            "text": "Did you did the thing?"
+          },
+          "possibleRepliesTypes": ["free_text", "choice"],
+          "choiceReplyOptions": [
+            {
+              "id": "00000000-0000-0000-0000-000000000001",
+              "disablesReminder": true,
+              "label": "Yes"
+            },
+            {
+              "id": "00000000-0000-0000-0000-000000000002",
+              "disablesReminder": false,
+              "label": "Not yet"
+            }
+          ]
+        }
+      }
+    ],
+    "unresolvedEntries": [
+
+    ]
+  }
+}

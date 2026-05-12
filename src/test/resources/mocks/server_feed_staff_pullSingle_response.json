@@ -1,0 +1,29 @@
+{
+  "requestStatus": {
+    "status": "OK",
+    "message": "Returning Practitioner [1ef9bda5-e67f-11ea-a057-fdaac99f1422] from Dispensary [fiktivDP]."
+  },
+  "responseContent": {
+    "feedAlias": "fiktivDP",
+    "feedItemId": "1ef9bda5-e67f-11ea-a057-fdaac99f1422",
+    "lastUpdated": "2021-06-02T20:20:29.079Z",
+    "feedItemVersion": 1,
+    "isActive" : false,
+    "isGuest" : true,
+    "roles": ["staff", "admin", "someVerySpecificRoleOfYourOrganization"],
+    "contact": {
+      "feedItemId": "2ab32c12-ded4-44b4-916d-8ef312f49277",
+      "lastName": "Quinn",
+      "firstName": "Michaela",
+      "middleName": "Anne",
+      "preferredGender": "F",
+      "email": "mquinn-md@mailinator.com",
+      "alternateEmail": "michaela-anne-quinn@mailinator.com",
+      "mobilePhone": "15552229999",
+      "professionalSalutation": "Dr",
+      "salutation": "Lady",
+      "titles": "Md, PhD",
+      "description": "Fantasy Family Doctor"
+    }
+  }
+}

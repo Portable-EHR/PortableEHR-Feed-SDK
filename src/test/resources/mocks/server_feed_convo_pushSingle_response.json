@@ -1,0 +1,45 @@
+{
+  "requestStatus": {
+    "status": "OK",
+    "message": "Created conversation 00000000-0000-0000-0000-000000000000"
+  },
+  "responseContent": {
+    "id": "00000000-0000-0000-0000-000000000000",
+    "status": "open",
+    "location": {
+      "en": "Reception",
+      "fr": "Acueil"
+    },
+    "staffTittle": "Requested documents for my claim",
+    "clientTittle": "Requested documents for my claim",
+    "createdOn": "2021-03-03T14:51:43.622Z",
+    "participants": [
+      {
+        "id": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+        "participantId": "10000000-0000-0000-0000-000000000001",
+        "type": "client",
+        "role": "participant",
+        "addedOn": "2021-03-03T14:51:43.622Z"
+      }
+    ],
+    "entries": [
+      {
+        "from": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+        "type": "message",
+        "audience": "all",
+        "attachmentCount" : 1,
+        "createdOn": "2021-03-03T14:51:43.622Z",
+        "payload": {
+          "text": "Hello, here is the requested document",
+          "attachments": [
+            {
+              "id": "00000000-0000-0000-0000-000000000000",
+              "name":  "the-document.pdf",
+              "mimeType": "application/pdf"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

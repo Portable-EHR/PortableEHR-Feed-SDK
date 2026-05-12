@@ -1,0 +1,72 @@
+{
+  "requestStatus": {
+    "status": "OK",
+    "message": "Returning details of Multicasts [00000000-0000-0000-0000-000000000000]"
+  },
+  "responseContent": {
+    "id": "00000000-0000-0000-0000-000000000000",
+    "name": "This is an existing Mcast!",
+    "template": {
+      "description": {
+        "renderer": "text",
+        "languages": [
+          {
+            "language": "en",
+            "value": "This is the content of the Mcast"
+          },
+          {
+            "language": "fr",
+            "value": "Voici le contenu du Mcast"
+          },
+          {
+            "language": "es",
+            "value": "Este es el contenido del Mcast"
+          }
+        ]
+      },
+      "summary": {
+        "renderer": "text",
+        "languages": [
+          {
+            "language": "en",
+            "value": "This is the text shown in the notification LIST"
+          },
+          {
+            "language": "fr",
+            "value": "Voici le texte affiché dans la liste de notifications"
+          },
+          {
+            "language": "es",
+            "value": "Este es el texto que se muestra en la LISTA de notificaciones"
+          }
+        ]
+      },
+      "subject": {
+        "renderer": "text",
+        "languages": [
+          {
+            "language": "en",
+            "value": "This is the subject in the detail of the Mcast"
+          },
+          {
+            "language": "fr",
+            "value": "C'est le sujet abordé en détail dans le Mcast."
+          },
+          {
+            "language": "es",
+            "value": "Este es el tema en detalle del Mcast"
+          }
+        ]
+      }
+    },
+    "target": {
+      "scope": "feed"
+    },
+    "phase": "editing",
+    "phaseStatus": "started",
+    "mutable": false,
+    "numberOfClients": 123,
+    "createdOn": "2024-01-14T23:41:21.050Z",
+    "lastUpdated": "2024-01-14T23:41:21.050Z"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "feedAlias": "fiktivDP",
+  "command": "pushSingle",
+  "parameters": {
+    "backendClientId": "4354c4cc-0656-6a6f-8eeb-ba00a47f7615",
+    "feedItemId": "70e973dc-1c46-4a02-97c7-6b2f21d4703a",
+    "reachable": false,
+    "identityVerified": false,
+    "emailVerified": false,
+    "mobileVerified": false,
+    "lastSeen": "2025-11-07T12:36:26.000Z",
+    "admission": {
+      "statusCode": "ADMISSION_COMPLETE",
+      "message": {
+        "renderer": "text",
+        "en": "Portable EHR has sucessfully processed your request for patient named [...].",
+        "fr": "DSÉ Portable a traité avec succès votre demande pour le patient nommé [...].",
+        "es": "El sistema Portable EHR ha procesado correctamente su solicitud para el paciente llamado [...]."
+      },
+      "createdOn": "2025-11-07T12:36:26.000Z"
+    },
+    "createdOn": "2025-11-07T12:36:26.000Z",
+    "lastUpdated": "2025-11-07T12:36:26.000Z"
+  }
+}

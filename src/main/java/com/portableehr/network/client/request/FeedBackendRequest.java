@@ -6,6 +6,7 @@
 package com.portableehr.network.client.request;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
+import com.portableehr.network.RequestCommand;
 
 /**
  * Class containing the minimum information sent on every request to FeedHub. Most request extend this class
@@ -23,20 +24,20 @@ public class FeedBackendRequest implements RequestToFeedHub {
     private String feedAlias = null;
 
     @JsonProperty("command")
-    private String command = null;
+    private RequestCommand command = null;
 
     @JsonProperty("parameters")
-    private FeedBackendRequestParameters parameters = null;
+    protected Object parameters = null;
 
     public FeedBackendRequest() {
     }
 
-    public FeedBackendRequest(String feedAlias, String command) {
+    public FeedBackendRequest(String feedAlias, RequestCommand command) {
         this.feedAlias = feedAlias;
         this.command = command;
     }
 
-    public FeedBackendRequest(String feedAlias, String command, FeedBackendRequestParameters parameters) {
+    public FeedBackendRequest(String feedAlias, RequestCommand command, Object parameters) {
         this.feedAlias = feedAlias;
         this.command = command;
         this.parameters = parameters;
@@ -50,19 +51,19 @@ public class FeedBackendRequest implements RequestToFeedHub {
         this.feedAlias = feedAlias;
     }
 
-    public String getCommand() {
+    public RequestCommand getCommand() {
         return command;
     }
 
-    public void setCommand(String command) {
+    public void setCommand(RequestCommand command) {
         this.command = command;
     }
 
-    public FeedBackendRequestParameters getParameters() {
+    public Object getParameters() {
         return parameters;
     }
 
-    public void setParameters(FeedBackendRequestParameters parameters) {
+    public void setParameters(Object parameters) {
         this.parameters = parameters;
     }
 

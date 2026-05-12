@@ -1,0 +1,51 @@
+{
+  "requestStatus": {
+    "status": "OK",
+    "message": "Created conversation entry 00000000-0000-0000-0000-000000000000"
+  },
+  "responseContent": {
+    "id": "00000000-0000-0000-0000-000000000000",
+    "from": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+    "type": "message",
+    "audience": "all",
+    "attachmentCount" : 1,
+    "createdOn": "2021-03-03T14:51:43.622Z",
+    "status" : [
+      {
+        "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+        "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+        "status": "received",
+        "date": "2021-03-03T14:51:43.622Z"
+      },
+      {
+        "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+        "entryId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+        "status": "received",
+        "date": "2021-03-03T14:51:43.622Z"
+      }
+    ],
+    "payload": {
+      "text": "Hello, here is the requested document",
+      "attachments": [
+        {
+          "id": "00000000-0000-0000-0000-000000000000",
+          "name":  "the-document.pdf",
+          "mimeType": "application/pdf"
+        }
+      ]
+    },
+    "possibleRepliesTypes": ["choice", "free_text"],
+    "choiceReplyOptions": [
+      {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "disablesReminder": true,
+        "label": "Done"
+      },
+      {
+        "id": "00000000-0000-0000-0000-000000000002",
+        "disablesReminder": false,
+        "label": "Not done"
+      }
+    ]
+  }
+}

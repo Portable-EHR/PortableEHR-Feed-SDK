@@ -1,0 +1,26 @@
+{
+  "requestStatus": {
+    "status": "OK",
+    "message": "Returning [2] Multicasts"
+  },
+  "responseContent": [
+    {
+      "id": "00000000-0000-0000-0000-000000000000",
+      "name": "New service Multicast",
+      "targetScope": "feed",
+      "phase": "editing",
+      "phaseStatus": "started",
+      "createdOn": "2024-01-14T23:41:21.050Z",
+      "lastUpdated": "2024-01-14T23:41:21.050Z"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "name": "Old something Multicast",
+      "targetScope": "feed",
+      "phase": "running",
+      "phaseStatus": "success",
+      "createdOn":   "2023-01-14T23:41:21.050Z",
+      "lastUpdated": "2016-03-16T15:30:45.000Z"
+    }
+  ]
+}

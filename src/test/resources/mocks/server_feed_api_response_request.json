@@ -1,0 +1,65 @@
+{
+  "feedAlias": "fiktivDP",
+  "command": "pushSingle",
+  "parameters": {
+    "feedItemId": "00000000-0000-0000-0000-000000000000",
+    "status" : "INVALID_PARAMETERS",
+    "message" : "Optional error message in case of error",
+    "responseContent": {
+      "feedItemId": "b9bdd7dd-5d81-41c7-8be2-702a1a49f11e",
+      "backendItemId": "a3bb366b-e553-4e93-9145-e731c670b288",
+      "backendItem": {
+        "lastUpdated": "2026-03-12T14:24:04.000Z",
+        "identifiedBy": [
+          {
+            "issuerAlias": "CA_QC_RAMQ",
+            "issuerKind": "healthCare",
+            "number": "1GUA90010113",
+            "backendItemId": "617c8f46-0a7d-4a6b-b62a-cf65a4964df5",
+            "expiresOn": "2025-02-11"
+          }
+        ],
+        "backendClientId": "a3bb366b-e553-4e93-9145-e731c670b288",
+        "locatedWith": {
+          "contact": {
+            "preferredLanguage": "es",
+            "preferredGender": "M",
+            "backendItemId": "477be20b-ab89-44fa-a3d9-e140233a2fa3",
+            "lastName": "1",
+            "firstName": "Guardian",
+            "email": "g1@mailinator.com",
+            "mobilePhone": "+1 438-336-4008"
+          }
+        },
+        "demographics": {
+          "placeOfBirth": {},
+          "motherPlaceOfBirth": {},
+          "name": {
+            "familyName": "1",
+            "firstName": "Guardian",
+            "middleName": "test"
+          },
+          "nameAtBirth": {
+            "familyName": "1",
+            "firstName": "Guardian",
+            "middleName": "test"
+          },
+          "genderAtBirth": "M",
+          "gender": "M",
+          "dateOfBirth": "1990-01-01"
+        }
+      },
+      "admission": {
+        "statusCode": "ADMISSION_COMPLETE",
+        "message": {
+          "renderer": "text",
+          "en": "Portable EHR has sucessfully processed your request for patient named [Guardian test 1].",
+          "fr": "DSÉ Portable a traité avec succès votre demande pour le patient nommé [Guardian test 1].",
+          "es": "El sistema Portable EHR ha procesado correctamente su solicitud para el paciente llamado [Guardian test 1]."
+        },
+        "createdOn": "2025-11-27T16:25:06.000Z"
+      }
+    }
+  },
+  "trackingId" : "4b9a0a60-e7b4-11ee-a290-4f164a24ac35"
+}

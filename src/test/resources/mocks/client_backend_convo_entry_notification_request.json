@@ -1,0 +1,24 @@
+{
+  "feedAlias": "fiktivDP",
+  "command": "pushSingle",
+  "parameters": {
+    "conversationId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+    "entry": {
+      "id": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+      "from": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+      "representedBy": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+      "type": "message",
+      "audience": "all",
+      "attachmentCount" : 0,
+      "createdOn": "2021-03-03T14:51:43.622Z",
+      "mentionedParticipants": [
+        {
+          "participantId": "1ef9bda0-e67f-11ea-a057-fdaac99f1111",
+          "reminder": "2021-03-03T14:51:43.622Z",
+          "reminderMethod": "sms",
+          "reminderState": "enabled"
+        }
+      ]
+    }
+  }
+}

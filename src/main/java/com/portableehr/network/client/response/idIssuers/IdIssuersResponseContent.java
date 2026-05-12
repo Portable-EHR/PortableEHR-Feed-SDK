@@ -6,15 +6,14 @@
 package com.portableehr.network.client.response.idIssuers;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
-import com.portableehr.model.client.JurisdictionIdIssuer;
-import com.portableehr.network.client.response.FeedHubApiResponseContent;
+import com.portableehr.model.JurisdictionIdIssuer;
 
 import java.util.List;
 
 /**
  * The responseContent field for the {@link IdIssuersResponse}
  * <pre><code>
- * [
+ * "results" : [
  *      {@link JurisdictionIdIssuer}1,
  *      {@link JurisdictionIdIssuer}2,
  *      ...
@@ -22,7 +21,7 @@ import java.util.List;
  * ]
  * </code></pre>
  */
-public class IdIssuersResponseContent extends FeedHubApiResponseContent {
+public class IdIssuersResponseContent {
 
     @JsonProperty("results")
     private List<JurisdictionIdIssuer> result;
