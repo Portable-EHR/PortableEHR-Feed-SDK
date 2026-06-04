@@ -9,18 +9,20 @@ import com.fasterxml.jackson.annotation.JsonCreator;
 import com.fasterxml.jackson.annotation.JsonValue;
 
 /**
- * A ISO 639-1 two-letter language code, in all lower case, of the preferred language of the contact.
- * For the moment, Portable EHR supports <i>en</i>, <i>fr</i> and <i>es</i>, as languages of communication.<br><br>
+ * A ISO 639-1 two-letter language code, in all lower case
+ * For the moment, Portable EHR supports <i>en</i>, <i>fr</i>, <i>es</i> and <i>de</i> as languages of communication.<br><br>
  * <b>en</b><br>
  * <b>fr</b><br>
  * <b>es</b><br>
+ * <b>de</b><br>
  */
 public enum LanguageEnum {
     EN("en"),
     FR("fr"),
-    ES("es");
+    ES("es"),
+    DE("de");
 
-    private String value;
+    private final String value;
 
     LanguageEnum(String value) {
         this.value = value;
