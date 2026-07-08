@@ -5,10 +5,12 @@
 
 package com.portableehr.model;
 
+import com.fasterxml.jackson.annotation.JsonFormat;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import com.portableehr.model.CountryEnum;
 import com.portableehr.model.IdIssuerKindEnum;
 
+import java.util.Date;
 import java.util.HashMap;
 import java.util.UUID;
 
@@ -23,7 +25,8 @@ import java.util.UUID;
  *    "issuerAlias": "CA_QC_CMQ",
  *    "description": {"fr": "Collège des médecins du Québec"...},
  *    "isTechnical": false,
- *    "officialWWWurl": "http://www.cmq.org/"
+ *    "officialWWWurl": "http://www.cmq.org/",
+ *    "deletedOn": "2026-05-13T15:21:03.050Z"
  * }
  * </code></pre>
  */
@@ -52,6 +55,10 @@ public class JurisdictionIdIssuer {
 
   @JsonProperty("officialWWWurl")
   private String officialWWWurl = null;
+
+  @JsonProperty("deletedOn")
+  @JsonFormat(shape = JsonFormat.Shape.STRING, pattern = "yyyy-MM-dd'T'HH:mm:ss.SSSXXX")
+  private Date deletedOn = null;
 
   public JurisdictionIdIssuer() {
 
@@ -131,4 +138,12 @@ public class JurisdictionIdIssuer {
   public void setOfficialWWWurl(String officialWWWurl) {
     this.officialWWWurl = officialWWWurl;
   }
+
+    public Date getDeletedOn() {
+        return deletedOn;
+    }
+
+    public void setDeletedOn(Date deletedOn) {
+        this.deletedOn = deletedOn;
+    }
 }

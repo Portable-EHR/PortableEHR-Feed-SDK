@@ -1029,7 +1029,8 @@
         "isTechnical": false,
         "officialWWWurl": "https://www.renap.gob.gt",
         "country": "GT",
-        "issuerKind": "stateID"
+        "issuerKind": "stateID",
+        "deletedOn": "2026-05-13T15:21:03.050Z"
       }
     ]
   }
