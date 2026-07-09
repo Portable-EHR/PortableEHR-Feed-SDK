@@ -259,9 +259,11 @@ public enum CountryEnum {
     YT("YT"),
     ZA("ZA"),
     ZM("ZM"),
-    ZW("ZW");
+    ZW("ZW"),
 
-    private String value;
+    ZZ("ZZ");
+
+    private final String value;
 
     CountryEnum(String value) {
         this.value = value;
