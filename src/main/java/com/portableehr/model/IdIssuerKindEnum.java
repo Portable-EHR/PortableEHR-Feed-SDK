@@ -14,7 +14,7 @@ import com.fasterxml.jackson.annotation.JsonValue;
  * <b>socialSecurity</b> : State organization providing social security coverage<br>
  * <b>passport</b> : State organization providing traveling document certifying the identity and nationality of the holder<br>
  * <b>practiceLicense</b> : State sanctioned organization issuing practice privilege for profession typically with health, legal or financial impact on the population<br>
- * <b>other</b> : For Portable EHR custom ids when none other is provided.<br>
+ * <b>other</b> : For ids issuers that are not listed yet.<br>
  */
 public enum IdIssuerKindEnum {
     HEALTHCARE("healthCare"),
@@ -25,7 +25,7 @@ public enum IdIssuerKindEnum {
     STATE_ID("stateID"),
     OTHER("other");
 
-    private String value;
+    private final String value;
 
     IdIssuerKindEnum(String value) {
         this.value = value;
